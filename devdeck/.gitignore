@@ -1,0 +1,50 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+.vite/
+
+# .NET
+bin/
+obj/
+*.user
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Docker / k8s
+docker-compose.override.local.yml
+
+# TLS certs (issued at deploy time)
+nginx/certs/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+!*.tfvars.example
+
+# Logs
+*.log
+logs/
